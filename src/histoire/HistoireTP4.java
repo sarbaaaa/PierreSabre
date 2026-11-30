@@ -37,5 +37,10 @@ public class HistoireTP4 {
 		Ronin roro = new Ronin("Roro", "shochu", 60);
 		roro.direBonjour();
 		roro.donner(marco);
+		
+		System.out.println("");
+		
+		// 3. Scénario Duel
+		roro.provoquer(yaku);
 	}
 }
